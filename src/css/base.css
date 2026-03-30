@@ -1,0 +1,35 @@
+/* ===== Base  ===== */
+
+/* ===== Class for hidden element ===== */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Body ===== */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-black);
+  background-color: var(--color-white);
+  font-family: var(--font-family-main), sans-serif;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.5;
+}
+
+main {
+  flex-grow: 1;
+}
